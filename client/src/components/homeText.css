@@ -1,0 +1,23 @@
+h1 {
+  font-family: "Source Code Pro", monospace;
+  font-size: 42px;
+  text-align: start;
+  line-height: 2.8rem;
+  word-spacing: 0px;
+  font-weight: 500;
+}
+
+.redText {
+  color: #dc3545;
+}
+
+.output {
+  text-align: center;
+
+  color: white;
+  
+}
+
+h2{
+    text-align: start;
+}
