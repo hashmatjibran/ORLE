@@ -1,0 +1,99 @@
+
+.about .content1 {
+    padding: 20px;
+}
+
+.about {
+    background-color: #dc354505;
+}
+
+.about, h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #dc3545;
+    text-transform: uppercase;
+}
+
+.about, h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: #212529;
+    font-family: 'Sanchez',"Poppins", serif;
+}
+
+.about {
+    display: block;
+}
+
+.about {
+    margin: 15px 0 30px 0;
+    line-height: 24px;
+}
+
+.about, .btn-read-more {
+    line-height: 0;
+    padding: 18px 20px;
+    border-radius: 20px;
+    transition: 0.5s;
+    color: #444444;
+    background: #dc354505;
+    box-shadow: 0px 5px 25px rgba(65, 84, 241, 0.3);
+}
+
+.btn-read-more:hover {
+    background: #212529;
+}
+
+.about, .btn-read-more  {
+    font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 1px;
+}
+
+.purecounter{
+    /* display: block;
+     font-family: "Nunito", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    letter-spacing: 1px; */
+
+    font-size: 20px;
+	display: block;
+	font-weight: 700;
+	color: #212529;
+}
+.about .btn-read-more  {
+    margin-left: 5px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.about .btn-read-more:hover  {
+    transform: translateX(5px);
+}
+
+.counts .count-box  {
+	
+}
+.counts .count-box {
+    font-size: 42px;
+	line-height: 0;
+	margin-right: 20px;
+	color: #4154f1;
+	display: flex;
+	align-items: center;
+	padding-left: 0.8rem;
+	width: 100%;
+	background: #fff;
+	box-shadow: 0px 0 30px rgba(1, 41, 112, 0.08);
+	border-radius: 10px;
+	margin-top: 10px;
+}
+.paraClass{
+        
+        font-family: "Nunito","Poppins", sans-serif;
+        font-size: 0.8rem;
+        margin-top: 1rem;
+        line-height: 24px;
+    }

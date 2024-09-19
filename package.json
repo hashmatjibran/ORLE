@@ -1,0 +1,23 @@
+{
+  "name": "orle",
+  "version": "1.0.0",
+  "description": "online reliable learning environment",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon server/index.js",
+    "build": "cd client && npm install && npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hashmatjibran/ORLE.git"
+  },
+  "author": "hashmat jibran",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hashmatjibran/ORLE/issues"
+  },
+  "homepage": "https://github.com/hashmatjibran/ORLE#readme",
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
