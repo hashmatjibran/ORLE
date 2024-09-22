@@ -1,6 +1,7 @@
 const express = require("express");
 const path = require('path');
 
+const router = express.Router();
 const PORT = process.env.PORT || 3001;
 
 const app = express();
@@ -13,6 +14,8 @@ app.get('/services',(req,res)=>{
   res.json({object:'the services route has beeen found'});
 })
 
+
+app.use('/api',router);
 app.listen(PORT, () => {
   console.log(`Server listening on ${PORT}`);
 });

@@ -1,5 +1,5 @@
 import React from 'react';
-import './orle.css';
+import '../homepageCss/orle.css';
 import AOS from 'aos';
 import "aos/dist/aos.css";
 import { useEffect } from 'react';

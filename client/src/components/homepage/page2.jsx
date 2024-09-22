@@ -1,16 +1,16 @@
 import React from "react";
 import Container from "react-bootstrap/Container";
-import erpIcon from "../Assets/erpIcon.png";
-import features from "../Assets/features-3.png";
-import webdevIcon from "../Assets/webdevIcon.png";
-import cussoftIcon from "../Assets/cussoftIcon.png";
-import creativeIcon from "../Assets/creativeIcon.png";
+import erpIcon from "../../Assets/erpIcon.png";
+import features from "../../Assets/features-3.png";
+import webdevIcon from "../../Assets/webdevIcon.png";
+import cussoftIcon from "../../Assets/cussoftIcon.png";
+import creativeIcon from "../../Assets/creativeIcon.png";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
-import "./page2.css";
+import "../homepageCss/page2.css";
 import Page3 from "./page3";
 
 export default function Page2() {
