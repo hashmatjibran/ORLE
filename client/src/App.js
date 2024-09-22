@@ -1,10 +1,11 @@
 
 
 import './App.css';
-import Olre from './components/orle';
-import Nav from './components/nav';
-import HomeText from './components/homeText.jsx';
-import Page2 from './components/page2.jsx';
+import Olre from './components/homepage/orle';
+import Nav from './components/homepage/nav';
+import HomeText from './components/homepage/homeText.jsx';
+import Page2 from './components/homepage/page2.jsx';
+import Footer from './components/homepage/footer.jsx'
 
 function App() {
 
@@ -20,15 +21,14 @@ function App() {
          <Olre className="orle"></Olre>
          <HomeText></HomeText>
       </section>
-      <section className='detailSection'>
-        
-      </section>
-
+      
       <section>
         <Page2 ></Page2>
       </section>
 
-      
+      <footer>
+      <Footer></Footer>
+      </footer>
           
     </div>
   );

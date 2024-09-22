@@ -2,11 +2,11 @@ import React from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
-import "./page3.css";
-import CoExIcon from '../Assets/CoExIcon.png';
-import FExIcon from '../Assets/FExIcon.png';
-import ProjectsIcon from '../Assets/ProjectsIcon.png';
-import RatingsIcon from '../Assets/RatingsIcon.png';
+import "../homepageCss/page3.css";
+import CoExIcon from '../../Assets/CoExIcon.png';
+import FExIcon from '../../Assets/FExIcon.png';
+import ProjectsIcon from '../../Assets/ProjectsIcon.png';
+import RatingsIcon from '../../Assets/RatingsIcon.png';
 
 export default function Page3() {
   useEffect(() => {

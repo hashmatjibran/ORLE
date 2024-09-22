@@ -1,0 +1,18 @@
+
+.footer{
+    background-color: black;
+    color: whitesmoke;
+}
+
+
+
+.facebook,.instagram,.linkedin {
+    color: maroon;
+    font-size: larger;
+}
+.facebook :hover , .instagram:hover, .linkedin :hover{
+    color: grey;
+}
+.footerLogo{
+    text-decoration: none;
+}
