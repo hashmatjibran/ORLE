@@ -1,34 +1,31 @@
 
-
+import { BrowserRouter ,Routes ,Route } from 'react-router-dom';
 import './App.css';
-import Olre from './components/homepage/orle';
-import Nav from './components/homepage/nav';
-import HomeText from './components/homepage/homeText.jsx';
-import Page2 from './components/homepage/page2.jsx';
-import Footer from './components/homepage/footer.jsx'
+
+import Services from './components/navComponents/services.jsx';
+import Layout from './components/layout.jsx';
+import Home from './components/homepage/Home.jsx';
+import About from './components/navComponents/About.jsx';
+import Training from './components/navComponents/Training.jsx';
 
 function App() {
 
 
 
   return (
+    
     <div className="App bg-slate-200">
-     <section className='Nav-section '>
-        <Nav></Nav>
-      </section> 
-      <section className="App-section ">
-        
-         <Olre className="orle"></Olre>
-         <HomeText></HomeText>
-      </section>
-      
-      <section>
-        <Page2 ></Page2>
-      </section>
-
-      <footer>
-      <Footer></Footer>
-      </footer>
+      <BrowserRouter>
+    <Routes>
+      <Route path='/' element={<Layout/>}/>
+      <Route index element={<Home/>}/>
+        <Route path='/home' element={<Home/>}/>
+        <Route path='/services' element={<Services/>}/>
+        <Route path='/about' element={<About/>} />
+        <Route path='/training' element={<Training/>} />
+      </Routes>
+      </BrowserRouter>
+    
           
     </div>
   );

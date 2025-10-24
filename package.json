@@ -18,6 +18,8 @@
   },
   "homepage": "https://github.com/hashmatjibran/ORLE#readme",
   "dependencies": {
-    "express": "^4.21.0"
+    "body-parser": "^1.20.3",
+    "express": "^4.21.0",
+    "razorpay": "^2.9.4"
   }
 }

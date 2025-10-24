@@ -1,0 +1,23 @@
+[
+  {
+    "order_id": "order_P4fhrnfguDCDSx",
+    "amount": 10000,
+    "currency": "INR",
+    "receipt": "receipt#1",
+    "status": "created"
+  },
+  {
+    "order_id": "order_P4fkrheIpa5POo",
+    "amount": 10000,
+    "currency": "INR",
+    "receipt": "receipt#1",
+    "status": "created"
+  },
+  {
+    "order_id": "order_P4fnADJScwa4XR",
+    "amount": 10000,
+    "currency": "INR",
+    "receipt": "receipt#1",
+    "status": "created"
+  }
+]

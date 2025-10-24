@@ -4,8 +4,9 @@ import Nav from 'react-bootstrap/Nav';
 import Container from 'react-bootstrap/Container';
 import AOS from "aos";
 import "aos/dist/aos.css";
-
+import { Link } from 'react-router-dom'
 import Navbar from 'react-bootstrap/Navbar';
+
 export default function NAV() {
  useEffect(()=>{
           AOS.init();
@@ -28,21 +29,28 @@ export default function NAV() {
            
           </Nav>
           <Nav  variant='underline'  defaultActiveKey="/home">
-            <Nav.Link href="/home">Home</Nav.Link>
+            <Nav.Link as={Link} to='/home' >
+     Home
+           </Nav.Link>
 
-             <Nav.Link eventKey="link-1">About</Nav.Link>
+             <Nav.Link as={Link}
+  to="/about" eventKey="link-1">  About</Nav.Link>
      
       
-        <Nav.Link eventKey="link-2">Services</Nav.Link>
+        <Nav.Link as={Link} to='/services' eventKey="link-2">Services</Nav.Link>
      
       
         <Nav.Link eventKey="link-3">Contact</Nav.Link>
+
+        
+        <Nav.Link as={Link} to="/training" eventKey="link-4">Training</Nav.Link>
      
       
-        <Nav.Link eventKey="link-4">Log In | SignUp</Nav.Link>
+        <Nav.Link eventKey="link-5">Log In | SignUp</Nav.Link>
           </Nav>
         </Navbar.Collapse>
       </Container>
+      
     </Navbar>
     {/* </Col> */}
         {/* <section className=' section2 flex text-black  justify-around'>
